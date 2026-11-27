@@ -879,7 +879,7 @@ body {
     color: var(--med-gray);
     font-size: 1.1rem;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 8px;
 }
 
@@ -888,6 +888,8 @@ body {
     font-size: 1.4rem;
     width: 30px;
     text-align: center;
+    flex-shrink: 0;
+    margin-top: 2px;
 }
 
 /* --- Instagram Feed Section --- */
